@@ -5,12 +5,10 @@
 
 ## SCSI Targets
 
- * SCST
+ * SCST (http://scst.sourceforge.net/)
  * STGT
- * IET
+ * IET (http://iscsitarget.sourceforge.net/)
  * LIO/TCM
- * http://scst.sourceforge.net/
- * http://iscsitarget.sourceforge.net/
 
 ##
 Требуется изучить технологию iSCSI. 
