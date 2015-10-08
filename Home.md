@@ -5,7 +5,10 @@
 
 ## SCSI Targets
 
- * 
+ * Open-iSCSI
+ * FreeNAS (os)
+ * iSCSI Enterprise target
+ * Openfiler (os)
 
 ##
 Требуется изучить технологию iSCSI. 
