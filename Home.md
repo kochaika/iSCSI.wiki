@@ -9,7 +9,6 @@
  * STGT
  * IET
  * LIO/TCM
-
  * http://scst.sourceforge.net/
  * http://iscsitarget.sourceforge.net/
 
