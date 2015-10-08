@@ -5,10 +5,10 @@
 
 ## SCSI Targets
 
- * iSCSI Enterprise target
- * Open-iSCSI
- * FreeNAS (os)
- * Openfiler (os)
+ * SCST
+ * STGT
+ * IET
+ * LIO/TCM
 
  * http://scst.sourceforge.net/
  * http://iscsitarget.sourceforge.net/
