@@ -5,9 +5,9 @@
 
 ## SCSI Targets
 
+ * iSCSI Enterprise target
  * Open-iSCSI
  * FreeNAS (os)
- * iSCSI Enterprise target
  * Openfiler (os)
 
 ##
