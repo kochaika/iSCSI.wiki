@@ -5,3 +5,6 @@
 
 ### iSCSI Initiator ###
 * [Установка и настройка iSCSI Initiator в Ubuntu Linux](https://github.com/pro100kot/iSCSI/wiki/Установка-и-настройка-iSCSI-Initiator-в-Ubuntu-Linux)
+
+### Справочник команд ###
+* [Краткий справочник команд](https://github.com/pro100kot/iSCSI/wiki/Краткий-справочник-команд)
