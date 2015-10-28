@@ -3,6 +3,9 @@
 ### SCST ###
 * [Установка и настройка SCST iSCSI Target в Ubuntu Linux](https://github.com/pro100kot/iSCSI/wiki/Установка-и-настройка-SCST-iSCSI-Target-в-Ubuntu-Linux)
 
+### STGT ###
+* [Установка и настройка STGT iSCSI Target в Ubuntu Linux](https://github.com/pro100kot/iSCSI/wiki/Установка-и-настройка-STGT-iSCSI-Target-в-Ubuntu-Linux)
+
 ### iSCSI Initiator ###
 * [Установка и настройка iSCSI Initiator в Ubuntu Linux](https://github.com/pro100kot/iSCSI/wiki/Установка-и-настройка-iSCSI-Initiator-в-Ubuntu-Linux)
 
