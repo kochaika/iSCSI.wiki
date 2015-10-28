@@ -10,7 +10,7 @@
 
 #### Определение имени STGT target'а ####
 
-Пример ниже создает таргет с ID = 1, при чем IGN таргета: iqn.2015-10.com.example:storage.disk2.amiens.sys1.xyz
+Пример ниже создает таргет с ID = 1, при чем IGN(iSCSI Qualified Name) таргета: iqn.2015-10.com.example:storage.disk2.amiens.sys1.xyz
 
 `tgtadm --lld iscsi --op new --mode target --tid 1 -T iqn.2015-10.com.example:storage.disk2.amiens.sys1.xyz`
 
