@@ -19,8 +19,8 @@
 
 При выполнении команды выше получим примерно такие результаты:
 
-`Target 1: iqn.2015-10.com.example:storage.disk2.amiens.sys1.xyz
-
+```
+Target 1: iqn.2015-10.com.example:storage.disk2.amiens.sys1.xyz
     System information:
         Driver: iscsi
         State: ready
@@ -30,7 +30,7 @@
             Type: controller
             SCSI ID: IET     00010000
             SCSI SN: beaf10
-            Size: 0 MB, Block size: 1
+            Size: 0 MB, Block sze: 1
             Online: Yes
             Removable media: No
             Prevent removal: No
@@ -42,7 +42,7 @@
             Backing store flags: 
     Account information:
     ACL information:
-
+```
 
 #### Добавление дополнительной логической единицы к STGT target'у ####
 
@@ -56,8 +56,8 @@
 
 Изменения:
 
-`Target 1: iqn.2015-10.com.example:storage.disk2.amiens.sys1.xyz
-
+```
+Target 1: iqn.2015-10.com.example:storage.disk2.amiens.sys1.xyz
     System information:
         Driver: iscsi
         State: ready
@@ -93,7 +93,7 @@
             Backing store flags: 
     Account information:
     ACL information:
-
+```
 
 #### Моделирование "отношений" STGT initiator и target ####
 Такой подход оценивается как удобный для изучения и тестирования STGT инициатора и целевого объекта в домашних условиях, просто используя для этих целей файловую систему.
@@ -104,9 +104,11 @@
 
 Результаты выполнения в нашем случае:
 
-`512+0 записей получено
+```
+512+0 записей получено
 512+0 записей отправлено
-скопировано 536870912 байт (537 MB), 2,8441 c, 189 MB/c`
+скопировано 536870912 байт (537 MB), 2,8441 c, 189 MB/c
+```
 
 * Добавим выделенный диск как логическую единицу в таргет:
 
@@ -116,9 +118,10 @@
 
 Проверим изменения в конфигурации таргета (через `tgtadm --lld iscsi --op show --mode target`)
 
-`Target 1: iqn.2015-10.com.example:storage.disk2.amiens.sys1.xyz
-    System information:
 
+```
+Target 1: iqn.2015-10.com.example:storage.disk2.amiens.sys1.xyz
+    System information:
         Driver: iscsi
         State: ready
     I_T nexus information:
@@ -167,6 +170,7 @@
             Backing store flags: 
     Account information:
     ACL information:
+```
 
 #### Активирование STGT target'а для работы с инициаторами ####
 
@@ -180,10 +184,11 @@
 
 * Результат проверки:
 
-`tcp        0      0 0.0.0.0:3260            0.0.0.0:*               LISTEN      7703/iscsi-scstd`
-
-`tcp6       0      0 :::3260                 :::*                    LISTEN      7703/iscsi-scstd`
+```
+tcp        0      0 0.0.0.0:3260            0.0.0.0:*               LISTEN      7703/iscsi-scstd
+tcp6       0      0 :::3260                 :::*                    LISTEN      7703/iscsi-scstd
+```
 
 Видим, порт прослушивается. В принципе, при таком подходе, как обещают авторы [источника](http://www.cyberciti.biz/tips/howto-setup-linux-iscsi-target-sanwith-tgt.html), к сконфигурированному нами тартегу будет доступ из интернета. 
 
-Для того чтобы в рамках нашего проекта к данному таргету начались обращения инициаторов, необходимо обратиться к [шагу настройки инициатора](https://github.com/pro100kot/iSCSI/wiki/Установка-и-настройка-iSCSI-Initiator-в-Ubuntu-Linux)
+Для того чтобы в рамках нашего проекта к данному таргету начались обращения инициаторов, необходимо обратиться к [шагу настройки инициатора](https://github.com/pro100kot/iSCSI/wiki/Установка-и-настройка-iSCSI-Initiator-в-Ubuntu-Linux).
