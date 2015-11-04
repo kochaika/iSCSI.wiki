@@ -11,3 +11,7 @@
 
 ### Справочник команд ###
 * [Краткий справочник команд](https://github.com/pro100kot/iSCSI/wiki/Краткий-справочник-команд)
+
+### Утилиты для тестирования ###
+* http://www.iometer.org/
+* http://sourceforge.net/projects/iscsisim/
