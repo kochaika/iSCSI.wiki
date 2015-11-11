@@ -18,4 +18,4 @@
 
 <b>Login</b>
 
-iscsiadm -m node --targetname "iqn.2006-10.net.vlnb:tgt" --portal "<ip-адрес>:3260" --login
+    iscsiadm -m node --targetname "iqn.2006-10.net.vlnb:tgt" --portal "<ip-адрес>:3260" --login
