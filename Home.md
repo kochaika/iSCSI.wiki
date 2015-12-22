@@ -1,4 +1,4 @@
-* [Задание](https://github.com/pro100kot/iSCSI/wiki/Задание)
+* [Цели и задачи](https://github.com/pro100kot/iSCSI/wiki/Задание)
 
 ### SCST ###
 * [Установка и настройка SCST iSCSI Target в Ubuntu Linux](https://github.com/pro100kot/iSCSI/wiki/Установка-и-настройка-SCST-iSCSI-Target-в-Ubuntu-Linux)
